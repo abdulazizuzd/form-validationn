@@ -1,0 +1,29 @@
+@mixin linear-font {
+   background: -webkit-linear-gradient(267.03deg, #00F0FF 4.01%, #5200FF 57.55%, #FF2DF7 114.97%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@mixin default-flex($x, $gap) {
+  display: flex;
+  align-items: center;
+  justify-content: $x;
+  gap: $gap;
+}
+@mixin font($font, $weight, $size) {
+  font-family: $font;
+  font-weight: $weight;
+  font-size: $size;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+@mixin btn-default($pad, $radius, $bg-color) {
+  padding: 50px;
+  padding: $pad;
+  border-radius: $radius;
+  background-color: $bg-color;
+}
+@mixin flex-direction($column-reverse,){
+  flex-direction: $column-reverse;
+
+}

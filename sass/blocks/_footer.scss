@@ -1,0 +1,33 @@
+.footer__line{
+    width: 1378px;
+    height: 1px;
+    background-image: $border-linear;
+    display: flex;
+    justify-content: center;
+}
+.footer__div{
+    display: flex;
+    justify-content:center;
+    color: rgba(255, 255, 255, 0.811);
+    gap: 800px;
+}
+@media (max-width:376px){
+    .footer__line{
+        display: flex;
+        width: 290px;
+        margin-bottom: 16px;
+
+    }
+    .footer__div{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    .footer__text{
+        font-size: 14px;
+    }
+    .bootom{
+        margin-bottom: 16px;
+    }
+}

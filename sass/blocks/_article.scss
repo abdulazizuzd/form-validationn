@@ -1,0 +1,39 @@
+
+.article__list{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 70px;
+}
+.p__div{
+    display: flex;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.833);
+}
+.container{
+    margin: auto;
+}
+
+.article__list2{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 92px;
+    margin-bottom: 60px;
+}
+@media (max-width:376px){
+    .article__list{
+        @include default-flex(center, 20px)
+    }
+
+    .item__img3{
+        display: none;
+    }
+    .item__img9{
+        display: flex;
+        order: -1;
+    }
+    .article__wrapper{
+        margin-bottom: 100px;
+    }
+}

@@ -1,0 +1,87 @@
+
+
+.ota {
+  @include default-flex(center, 15px);
+}
+.header__list{
+  @include default-flex(center, 15px);
+
+}
+.header__item{
+  @include default-flex(center , 5px)
+}
+.header__input{
+  width: 180px;
+  height: 30px;
+  border: none;
+}
+.contain{
+  @include default-flex(center,150px);
+}
+.input__div{
+  width: 240px;
+  height: 35px;
+  border-radius: 5px;
+  background: #272F43;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.header__icon{
+  color: #7A7D86;
+}
+.header__icon2{
+  color: rgba(255, 255, 255, 0.805);
+}
+.header__btn{
+  background: #000;
+  border: 1px solid rgba(255, 255, 255, 0.744);
+  padding: 7px 10px;
+  border-radius: 5px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.744);
+
+}
+
+.header__link{
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.896);
+  font-size: 14px;
+}
+.header__input{
+  background-color: #272F43;
+}
+.header__text{
+  color: rgba(255, 255, 255, 0.896);
+}
+.input__ota{
+  @include default-flex(center, 15px);
+}
+.header__icon3{
+  color: white;
+  font-size:30px;
+}
+.header__icon3{
+  display: none;
+}
+@media (max-width: 376px){
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  .header__responsive{
+     padding: 18px 0;
+    background: #292828;
+  }
+  .header__list{
+    display: none;
+  }
+  .input__ota{
+    display: none;
+  }
+  .header__icon3{
+    display: block;
+  }
+}

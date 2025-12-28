@@ -1,0 +1,145 @@
+.hero__title {
+  color: white;
+  font-size: 52px;
+  font-weight: 400;
+}
+.info__text {
+  color: rgba(255, 255, 255, 0.775);
+  line-height: 28px
+}
+
+.hero__icon {
+  @include linear-font;
+  padding: 0 10px;
+  @include linear-font;
+
+  :before {
+    display: initial;
+  }
+  color: red;
+}
+.hero_icon {
+  font-size: 40px;
+  background: linear-gradient(45deg, #00f0ff, #ff00f0);
+  // -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero__div-btn {
+  @include btn-default(12px, 5px, #000);
+  border: none;
+  border-radius: 50px;
+  color: white;
+}
+.hero__div {
+  padding: 1px;
+  border-radius: 50px;
+  background-image: $border-linear;
+  width: max-content;
+}
+.first__info-wrapper {
+  @include default-flex(center, 210px);
+  margin-bottom: 50px
+}
+.second__info-wrapper{
+  @include default-flex(center, 210px);
+  margin-bottom: 50px;
+  flex-direction: row-reverse
+  
+}
+
+.third__info-wrapper {
+  @include default-flex(center, 210px);
+  margin-bottom: 50px;
+  flex-direction: column-reverse;
+  
+}
+.forth__info-wrapper{
+  @include default-flex(center, 210px);
+  margin-bottom: 30px;
+
+  
+}
+.info__line{
+  width: 400px;
+  height: 1px;
+  background-image: $border-linear;
+  margin-bottom:  20px;
+}
+.info__btn__div {
+  padding: 1px;
+  border-radius: 50px;
+  background-image: $border-linear;
+  width: max-content;
+  display: flex;
+}
+.info__btn {
+    @include btn-default(12px, 5px, #000);
+    border: none;
+    padding: 8px 40px;
+    border-radius: 50px;
+    color: white;
+}
+
+.hero__title-gradient {
+  @include linear-font;
+}
+.hero__line {
+  @include linear-font;
+}
+.br{
+  display: none;
+}
+.br1{
+  display: block;
+}
+.second__info-img{
+  width: 530px;
+  height: 530px;
+}
+.info__em{
+  color: #0075FF;
+}
+@media (max-width:376px){
+  .first__info-wrapper {
+  @include default-flex(center, 18px);
+  flex-direction: column-reverse;
+  }
+  .second__info-wrapper{
+    flex-direction: column-reverse;
+    gap: 16px;
+  }
+  .second__info-img{
+  width: 295px;
+  height: 283px;
+  }
+
+  .wrpr__wrapper {
+  @include default-flex(center, 18px);
+  flex-direction: column-reverse
+  }
+  .hero__title{
+    font-size: 38px;
+    text-align: center;
+  }
+  .info__text{
+    text-align: center;
+    font-size: 14px;
+    line-height: 23px;
+  }
+  .br{
+    display: block;
+  }
+  .br1{
+    display: none;
+  }
+  .hero__line{
+    text-align: center;
+    margin-bottom: 15px
+  }
+  .hero__div-btn{
+    @include default-flex(center , 0px);
+    padding:10px 100px;
+  }
+
+}
